@@ -220,3 +220,4 @@ En el diagrama de casos de uso se especifica las funciones que prodrá realizar 
 |**DEPENDENCIAS**|FR-006|
 
 ## 4. Diagrama de casos de uso
+![](https://drive.google.com/file/d/1vDtSqwlCBzTWdWbK58U3tRgG2B9hucDx/view?usp=sharing)
